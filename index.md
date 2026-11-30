@@ -1,11 +1,11 @@
 ---
 layout: default
-title: The Map
+title: Translated in Tashkent
 ---
 {% include nav.html %}
 
 # Tashkent's Translations
-A spatial history of Tashkent and the places it was tied to during the time of the Great Terror.
+A spatial history of Tashkent and the places it was tied to during the Great Terror.
 
 ## The Map
 <iframe src="map/" width="100%" height="520"
