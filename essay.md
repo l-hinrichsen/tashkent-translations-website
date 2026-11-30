@@ -44,7 +44,7 @@ distinction. Cho’lpon’s 1936 translation of Pushkin’s  Boris Godunov  is c
 while Oybek’s  Eugene Onegin  , dated in the same year and originating from the same city, is 
 unpurged. Qodiriy, who translated Chekhov’s  The Cherry Orchard  from Moscow, was also 
 arrested under Stalin. These points complicate the performative nature of politics during the 
-Great Terror. Soviet propaganda, including the 1933 poster *The Typewriter of Capitalism*, 
+Great Terror. Soviet political education, what most recognize as the 'USSR propaganda posters,' including the 1933 poster *The Typewriter of Capitalism*, 
 associated Western writing with capitalist influence. This provides context for understanding the 
 political suspicion surrounding literary activity originating abroad. However, the map 
 complicates any assumption that translating literature from abroad automatically made someone 
@@ -121,7 +121,3 @@ National Encyclopedia of Uzbekistan State Scientific Publishing House.
 
 [^5]: Sherry, S. (2015).  Discourses of Regulation and Resistance: Censoring Translation in the the 
 Stalin and Khrushchev Soviet Era  . Edinburgh University Press.
-
-Image Resources
-Man Reading in Uzbek - Princeton University
-The Typewriter of Capitalism - The Hoover Institution
