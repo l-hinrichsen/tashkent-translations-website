@@ -5,11 +5,11 @@ title: The Resources
 {% include nav.html %}
 Sources, readings, and tools that helped with this project.
 <div role="group" aria-label="Filter resources by category">
-<button type="button" data-filter="all" aria-pressed="false">All</button>
+<button type="button" data-filter="all" aria-pressed="true">All</button>
 {% assign cats = site.data.resources | map: "category" | uniq | sort %}
 {% for c in cats %}
 <button type="button" data-filter="{{ c | slugify }}" aria-
-pressed="false">{{ c }}</button>
+pressed="false">Images</button>
 {% endfor %}
 </div>
 <ul style="list-style:none; padding-left:0;">
