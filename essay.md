@@ -111,9 +111,4 @@ Stalin and Khrushchev Soviet Era  . Edinburgh University Press.
 [^3]: Cho‘lpon, Abdulhamid. “Nutq (1937)” [Speech (1937)]. Prepared by Sherali Turdiev (2012). 
 Ziyouz.uz  ,  https://ziyouz.uz/matbuot/jadid-matbuoti/cholpon-nutq-1937/ 
 
-[^4]: Cho‘lpon, Abdulhamid. Original Uzbek "«Hamlet» teatrda qöyilgandan keyin, hamma vaqt Şekspirning asarida tarjimonning nomi çiqmaydi. Moskvada tarjimon xususida heç bir narsa yozilmadi" 
-
-[^] "Oʻzbekiston milliy ensiklopediyasi" (2005).  National  Encyclopedia of Uzbekistan  . Tashkent: 
-National Encyclopedia of Uzbekistan State Scientific Publishing House.
-
-[^]: Chatterjee, Choi, et al. Russia’s Long Twentieth Century. Abingdon, Oxon, and New York, NY: Routledge, 2016.
+[^4]: Cho‘lpon, Abdulhamid. Original Uzbek "«Hamlet» teatrda qöyilgandan keyin, hamma vaqt Şekspirning asarida tarjimonning nomi çiqmaydi. Moskvada tarjimon xususida heç bir narsa yozilmadi"
