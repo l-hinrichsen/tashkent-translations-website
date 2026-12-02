@@ -86,11 +86,11 @@ further demonstrates that translation connected international literature to both
 and performance. A single work could connect Tashkent to an English playwright, 
 Russian-language intermediaries, and Uzbek translators. 
 
-This map is unable to analyze an exhaustive list of translations published during this timeframe. With the Soviet Union’s emphasis on promoting intellectual and artistic culture, translations of novels, plays, and operas were abundant in a way that is not well preserved. The destruction of potentially valuable translations during the time in question is, by no mistake, due to the Great Terror itself. Of the surviving publications, credibly accessing information about a larger sample is not possible without consulting physical records. Another historical reason for the limited number of translations available is because in some works, translators were not credited for their work: a clear missing piece should those works be included in the map. Cho’lpon himself spoke of this in his 1937 speech, specifically in reference to Shakespeare’s plays:
+This map is unable to analyze an exhaustive list of translations published during this timeframe. With the Soviet Union’s emphasis on promoting intellectual and artistic culture, translations of novels, plays, and operas were abundant in a way that is not well preserved. The destruction of potentially valuable translations during the time in question is, by no mistake, due to the Great Terror itself. Of the surviving publications, credibly accessing information about a larger sample is not possible without consulting physical records. Another historical reason for the limited number of translations available is because in some works, translators were not credited for their work: a clear missing piece should those works be included in the map. Cho’lpon himself spoke of this in his 1937 speech,[^3] specifically in reference to Shakespeare’s plays:
 
 > After "Hamlet" is performed in the theater, the translator's name does not always appear in Shakespeare's work. Nothing is written about a translator in Moscow.
 >
-> Cho'lpon, *Speech* (1937).[^3]
+> Cho'lpon, *Speech* (1937).
  
 
 The information presented in the map comes from a combination of scholarly research, 
