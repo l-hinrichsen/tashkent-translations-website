@@ -71,10 +71,10 @@
     function clean(v){ return (v===null||v===undefined)?"":String(v).trim(); }
     function cat(p){ return clean(p.type||p.Type).toLowerCase(); }
     function popupHtml(p, forceHdr){
-      const name=clean(p.title)||clean(p.title)||"Untitled", date=clean(p.Date)||clean(p.date),
+      const title=clean(p.title)||clean(p.title)||"Untitled", date=clean(p.Date)||clean(p.date),
             desc=clean(p.Description)||clean(p.description), src=clean(p.Source)||clean(p.source);
       let hc = forceHdr || ((cat(p)==="within")?"within":(cat(p)==="connected")?"connected":"neutral");
-      let h='<div class="pop"><div class="hdr '+hc+'"><div class="name">'+name+'</div>';
+      let h='<div class="pop"><div class="hdr '+hc+'"><div class="name">'+title+'</div>';
       //'if(date) h+='<div class="date">'+date+'</div>';' can be added back in if date should be a subheading rather than in the metadata part.
       h+='</div><div class="body">';
       //metadata for lines, should show in the popup? hopefully
