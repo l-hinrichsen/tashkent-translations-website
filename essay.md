@@ -103,7 +103,10 @@ sources allow the map to demonstrate more than the geographic origins of individ
 reveal Tashkent as a point of connection within a literary network extending across national and 
 linguistic boundaries, even through changes in the governing of that network. 
 
-[^1]: Chatterjee, Choi, et al. Russia’s Long Twentieth Century. Abingdon, Oxon, and New York, NY: Routledge, 2016.
+[^1]: Quénu, Benjamin. "From Russian to Uzbek: Unequal Cultural Transfers and Institutional Supervision under Stalinist Rule." 2024.
+
+[^2]: Sherry, S. (2015).  Discourses of Regulation and Resistance: Censoring Translation in the the 
+Stalin and Khrushchev Soviet Era  . Edinburgh University Press.
 
 [^3] Cho‘lpon, Abdulhamid. “Nutq (1937)” [Speech (1937)]. Prepared by Sherali Turdiev (2012). 
 Ziyouz.uz  ,  https://ziyouz.uz/matbuot/jadid-matbuoti/cholpon-nutq-1937/ 
@@ -113,7 +116,4 @@ Ziyouz.uz  ,  https://ziyouz.uz/matbuot/jadid-matbuoti/cholpon-nutq-1937/
 [^] "Oʻzbekiston milliy ensiklopediyasi" (2005).  National  Encyclopedia of Uzbekistan  . Tashkent: 
 National Encyclopedia of Uzbekistan State Scientific Publishing House.
 
-[^1]: Quénu, Benjamin. "From Russian to Uzbek: Unequal Cultural Transfers and Institutional Supervision under Stalinist Rule." 2024.
-
-[^2]: Sherry, S. (2015).  Discourses of Regulation and Resistance: Censoring Translation in the the 
-Stalin and Khrushchev Soviet Era  . Edinburgh University Press.
+[^]: Chatterjee, Choi, et al. Russia’s Long Twentieth Century. Abingdon, Oxon, and New York, NY: Routledge, 2016.
