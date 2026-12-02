@@ -1,6 +1,6 @@
 ---
 layout: default
-title: The Resources
+title: Resources
 ---
 {% include nav.html %}
 
