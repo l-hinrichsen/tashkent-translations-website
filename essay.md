@@ -68,10 +68,10 @@ institutional explanation for this continuity. He describes the increased superv
 through the Writer’s Union of Uzbekistan, which is indicated on the map, and examines how 
 increased local and central authorities shaped the conditions of production. Translation fulfilled 
 the Soviet goals of cultural modernization, but fits within institutions monitoring its ideological 
-output.[^4] Samantha Sherry’s study of translation under Stalin places the map of 
+output.[^1] Samantha Sherry’s study of translation under Stalin places the map of 
 Tashkent’s translations within a broader Soviet context. Her research examines how foreign 
 literature remained desirable to Soviet readers, even during heightened focus on limiting foreign 
-ideas.[^5] Sherry’s work focuses on translation into Russian in the more traditionally European cities 
+ideas.[^2] Sherry’s work focuses on translation into Russian in the more traditionally European cities 
 of the Soviet Union, and her ideas align with the results of Tashkent’s changed spatial 
 connections shown on the map. 
 
@@ -79,14 +79,14 @@ Cho’lpon’s own account adds a dimension that the map cannot convey. In a spe
 delivered at a Writer’s Meeting in 1937, preserved in the Central State Archive of Uzbekistan 
 and recently digitized, he discusses his translation work and the difficulty he encountered. He 
 describes collaboration with other Uzbek translators and a frequent need to use Russian 
-intermediary translations in producing  Hamlet.[^2] The connection is represented 
+intermediary translations in producing  Hamlet.[^3] The connection is represented 
 by a line connecting London and Tashkent directly, but cannot depict the complete route of every 
 translation with certainty. The theatrical production of Cho’lpon’s  Hamlet  in Tashkent in 1935 
 further demonstrates that translation connected international literature to both print publications 
 and performance. A single work could connect Tashkent to an English playwright, 
 Russian-language intermediaries, and Uzbek translators. 
 
-This map is unable to analyze an exhaustive list of translations published during this timeframe. With the Soviet Union’s emphasis on promoting intellectual and artistic culture, translations of novels, plays, and operas were abundant in a way that is not well preserved. The destruction of potentially valuable translations during the time in question is, by no mistake, due to the Great Terror itself. Of the surviving publications, credibly accessing information about a larger sample is not possible without consulting physical records. Another historical reason for the limited number of translations available is because in some works, translators were not credited for their work: a clear missing piece should those works be included in the map. Cho’lpon himself spoke of this in his 1937 speech,[^3] specifically in reference to Shakespeare’s plays:
+This map is unable to analyze an exhaustive list of translations published during this timeframe. With the Soviet Union’s emphasis on promoting intellectual and artistic culture, translations of novels, plays, and operas were abundant in a way that is not well preserved. The destruction of potentially valuable translations during the time in question is, by no mistake, due to the Great Terror itself. Of the surviving publications, credibly accessing information about a larger sample is not possible without consulting physical records. Another historical reason for the limited number of translations available is because in some works, translators were not credited for their work: a clear missing piece should those works be included in the map. Cho’lpon himself spoke of this in his 1937 speech,[^4] specifically in reference to Shakespeare’s plays:
 
 > After "Hamlet" is performed in the theater, the translator's name does not always appear in Shakespeare's work. Nothing is written about a translator in Moscow.
 >
@@ -108,10 +108,12 @@ linguistic boundaries, even through changes in the governing of that network.
 [^3] Cho‘lpon, Abdulhamid. “Nutq (1937)” [Speech (1937)]. Prepared by Sherali Turdiev (2012). 
 Ziyouz.uz  ,  https://ziyouz.uz/matbuot/jadid-matbuoti/cholpon-nutq-1937/ 
 
+[^4] Cho‘lpon, Abdulhamid. Original Uzbek "«Hamlet» teatrda qöyilgandan keyin, hamma vaqt Şekspirning asarida tarjimonning nomi çiqmaydi. Moskvada tarjimon xususida heç bir narsa yozilmadi" 
+
 [^] "Oʻzbekiston milliy ensiklopediyasi" (2005).  National  Encyclopedia of Uzbekistan  . Tashkent: 
 National Encyclopedia of Uzbekistan State Scientific Publishing House.
 
-[^4]: Quénu, Benjamin. "From Russian to Uzbek: Unequal Cultural Transfers and Institutional Supervision under Stalinist Rule." 2024.
+[^1]: Quénu, Benjamin. "From Russian to Uzbek: Unequal Cultural Transfers and Institutional Supervision under Stalinist Rule." 2024.
 
-[^5]: Sherry, S. (2015).  Discourses of Regulation and Resistance: Censoring Translation in the the 
+[^2]: Sherry, S. (2015).  Discourses of Regulation and Resistance: Censoring Translation in the the 
 Stalin and Khrushchev Soviet Era  . Edinburgh University Press.
