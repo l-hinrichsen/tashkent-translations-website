@@ -75,9 +75,14 @@
             desc=clean(p.Description)||clean(p.description), src=clean(p.Source)||clean(p.source);
       let hc = forceHdr || ((cat(p)==="within")?"within":(cat(p)==="connected")?"connected":"neutral");
       let h='<div class="pop"><div class="hdr '+hc+'"><div class="name">'+name+'</div>';
-      if(date) h+='<div class="date">'+date+'</div>';
+      //'if(date) h+='<div class="date">'+date+'</div>';' can be added back in if date should be a subheading rather than in the metadata part.
       h+='</div><div class="body">';
+      //metadata for lines, should show in the popup? hopefully
       if(desc) h+='<div class="desc">'+desc+'</div>';
+      if (p.translator) h += `<b>Translator:</b> ${p.translator}<br>`;
+      if (p.Date) h += `<b>Date:</b> ${p.Date}<br>`;
+      if (p.title) h += `<b>Work:</b> ${p.title}<br>`;
+      //end metadata
       return h+'</div></div>';
     }
 
