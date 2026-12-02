@@ -86,18 +86,12 @@ further demonstrates that translation connected international literature to both
 and performance. A single work could connect Tashkent to an English playwright, 
 Russian-language intermediaries, and Uzbek translators. 
 
-> This is a sample quote.
->
-> Sample Quote, *Where it came from* (Year), page.[^3]
+This map is unable to analyze an exhaustive list of translations published during this timeframe. With the Soviet Union’s emphasis on promoting intellectual and artistic culture, translations of novels, plays, and operas were abundant in a way that is not well preserved. The destruction of potentially valuable translations during the time in question is, by no mistake, due to the Great Terror itself. Of the surviving publications, credibly accessing information about a larger sample is not possible without consulting physical records. Another historical reason for the limited number of translations available is because in some works, translators were not credited for their work: a clear missing piece should those works be included in the map. Cho’lpon himself spoke of this in his 1937 speech, specifically in reference to Shakespeare’s plays:
 
-The map fails to provide an exhaustive list of translations produced during this period. 
-Surviving digital records offer a partial view, while the destruction of publications and disruption 
-of translator’s careers leave obvious gaps in the corpus. A fuller account would require 
-consultation of physical archives. The map also cannot establish a precise route by which every 
-work reached Tashkent, nor can it visualize why a particular translator became a victim of the 
-Great Terror. Geographic connections reveal the existence and reach of an intellectual exchange 
-connecting Tashkent to a broad world, but they cannot independently explain the experience of 
-individuals who sustained it. 
+> After "Hamlet" is performed in the theater, the translator's name does not always appear in Shakespeare's work. Nothing is written about a translator in Moscow.
+>
+> Cho'lpon, *Speech* (1937).[^2]
+ 
 
 The information presented in the map comes from a combination of scholarly research, 
 biographical sources, and historical sources. Quénu’s study provides the institutional context for 
