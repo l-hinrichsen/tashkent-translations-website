@@ -71,17 +71,17 @@
     function clean(v){ return (v===null||v===undefined)?"":String(v).trim(); }
     function cat(p){ return clean(p.type||p.Type).toLowerCase(); }
     function popupHtml(p, forceHdr){
-      const title=clean(p.title)||clean(p.title)||"Untitled", date=clean(p.Date)||clean(p.date),
+      const title=clean(p.title)||clean(p.title)||"Untitled", date=clean(p.Date)||clean(p.date),  //'title=clean(p.title)' to match the +title+ below; do NOT use 'name'
             desc=clean(p.Description)||clean(p.description), src=clean(p.Source)||clean(p.source);
       let hc = forceHdr || ((cat(p)==="within")?"within":(cat(p)==="connected")?"connected":"neutral");
-      let h='<div class="pop"><div class="hdr '+hc+'"><div class="name">'+title+'</div>';
+      let h='<div class="pop"><div class="hdr '+hc+'"><div class="name">'+title+'</div>'; //this line has to say +title+ to match the 'title=clean(p.title)' line
       //'if(date) h+='<div class="date">'+date+'</div>';' can be added back in if date should be a subheading rather than in the metadata part.
       h+='</div><div class="body">';
       //metadata for lines, should show in the popup? hopefully
       if(desc) h+='<div class="desc">'+desc+'</div>';
       if (p.translator) h += `<b>Translator:</b> ${p.translator}<br>`;
       if (p.Date) h += `<b>Date:</b> ${p.Date}<br>`;
-      if (p.title) h += `<b>Work:</b> ${p.title}<br>`;
+        //'if (p.title) h += `<b>Work:</b> ${p.title}<br>`;' can be added if we want a different title for the popup, but i figure it is redundant here
       //end metadata
       return h+'</div></div>';
     }
