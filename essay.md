@@ -16,8 +16,8 @@ and must be ignored. But Tashkent remained connected to literary sources across 
 Union and Europe after the Great Terror. An analysis of Tashkent’s spatial history through 
 translations is complex and requires understanding the map of translations in addition to the 
 historical context of literature in the Soviet Union; it was shaped by institutions, political 
-pressures, and individual careers. This essay argues that the Great Terror disrupted Tashkent’s 
-spatial connections without completely disconnecting it from the international world. It examines 
+pressures, and individual careers. **This essay argues that the Great Terror disrupted Tashkent’s 
+spatial connections without completely disconnecting it from the international world.** It examines 
 geographic origins of translated works, comparing the map’s purged, unpurged, and post-purge 
 categories, and considers the vast experience of translators working to connect Tashkent to 
 various other spaces through literature. Analysis of this map uncovers an intellectual network 
