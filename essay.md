@@ -105,10 +105,8 @@ linguistic boundaries, even through changes in the governing of that network.
 
 [^1]: Quénu, Benjamin. "From Russian to Uzbek: Unequal Cultural Transfers and Institutional Supervision under Stalinist Rule." 2024.
 
-[^2]: Sherry, S. (2015).  Discourses of Regulation and Resistance: Censoring Translation in the the 
-Stalin and Khrushchev Soviet Era  . Edinburgh University Press.
+[^2]: Sherry, S. (2015).  Discourses of Regulation and Resistance: Censoring Translation in the the Stalin and Khrushchev Soviet Era  . Edinburgh University Press.
 
-[^3]: Cho‘lpon, Abdulhamid. “Nutq (1937)” [Speech (1937)]. Prepared by Sherali Turdiev (2012). 
-Ziyouz.uz  ,  https://ziyouz.uz/matbuot/jadid-matbuoti/cholpon-nutq-1937/ 
+[^3]: Cho‘lpon, Abdulhamid. “Nutq (1937)” [Speech (1937)]. Prepared by Sherali Turdiev (2012). Ziyouz.uz  ,  https://ziyouz.uz/matbuot/jadid-matbuoti/cholpon-nutq-1937/ 
 
 [^4]: Cho‘lpon, Abdulhamid. Original Uzbek "«Hamlet» teatrda qöyilgandan keyin, hamma vaqt Şekspirning asarida tarjimonning nomi çiqmaydi. Moskvada tarjimon xususida heç bir narsa yozilmadi"
