@@ -36,7 +36,7 @@ Vyoshenskaya introduces works by Sholokhov. Beyond the Soviet Union, London appe
 through Shakespeare’s  Hamlet  and  Othello  . Florence, Jena, and Frankfurt connect Tashkent to 
 Italian and German literature. These locations demonstrate that Tashkent’s literary connections 
 extended beyond a single Soviet culture, signifying its importance as a global hub for the flow of 
-ideas. 
+ideas.
 
 The map’s purged and unpurged categories reveal that geographic origin alone did not 
 determine the fate of a translation. St Petersburg is particularly useful for examining this 
@@ -44,20 +44,22 @@ distinction. Cho’lpon’s 1936 translation of Pushkin’s  Boris Godunov  is c
 while Oybek’s  Eugene Onegin  , dated in the same year and originating from the same city, is 
 unpurged. Qodiriy, who translated Chekhov’s  The Cherry Orchard  from Moscow, was also 
 arrested under Stalin. These points complicate the performative nature of politics during the 
-Great Terror. Soviet political education, what most recognize as the 'USSR propaganda posters,' including the 1933 poster *The Typewriter of Capitalism*, 
-associated Western writing with capitalist influence. This provides context for understanding the 
+Great Terror. Soviet political education, notorious posters including the 1933 work *The Typewriter of Capitalism*, 
+pictured below associated Western writing with capitalist influence. 
+
+![The Typewriter of Capitalism.](images/tashkent2.jpg)
+
+This provides context for understanding the 
 political suspicion surrounding literary activity originating abroad. However, the map 
-complicates any assumption that translating literature from abroad automatically made someone 
+complicates the view that translating literature from abroad automatically made someone 
 a target. Outcomes ranging from international works published after the Great Terror to the 
 arrests of writers translating works from within the Soviet Union suggest that the ideological 
 crimes committed during this period were much more complex than they were presented to 
 citizens. 
 
-![The Typewriter of Capitalism.](images/tashkent2.jpg)
-
 The post-purge lines demonstrate that these connections did not disappear after the Great 
 Terror. London remains present through Shayxzoda’s 1948 translation of  Hamlet  and Mannon 
-Uyg’ur’s 1940 translation of  Othello  . St Petersburg and Moscow are still prevalent, connecting 
+Uyg’ur’s 1940 translation of  Othello. St Petersburg and Moscow are still prevalent, connecting 
 traditionally Russian authors to Tashkent repeatedly. The range of these origins suggests that 
 translation continued to bring works from different parts of the Soviet Union and Europe into 
 Uzbek literary production. The map does not claim or demonstrate that these works were 
@@ -71,27 +73,23 @@ the Soviet goals of cultural modernization, but fits within institutions monitor
 output.[^1] Samantha Sherry’s study of translation under Stalin places the map of 
 Tashkent’s translations within a broader Soviet context. Her research examines how foreign 
 literature remained desirable to Soviet readers, even during heightened focus on limiting foreign 
-ideas.[^2] Sherry’s work focuses on translation into Russian in the more traditionally European cities 
+ideas.[^2] Sherry’s work focuses on translation into Russian in the more populated cities 
 of the Soviet Union, and her ideas align with the results of Tashkent’s changed spatial 
-connections shown on the map. 
+connections shown on the map. Viewing these works with the context added by the map demonstrates the continuation of Tashkent's spatial connections via literature alongside political restrictions elsewhere in the Soviet Union.
 
 Cho’lpon’s own account adds a dimension that the map cannot convey. In a speech 
 delivered at a Writer’s Meeting in 1937, preserved in the Central State Archive of Uzbekistan 
 and recently digitized, he discusses his translation work and the difficulty he encountered. He 
 describes collaboration with other Uzbek translators and a frequent need to use Russian 
-intermediary translations in producing  Hamlet.[^3] The connection is represented 
-by a line connecting London and Tashkent directly, but cannot depict the complete route of every 
-translation with certainty. The theatrical production of Cho’lpon’s  Hamlet  in Tashkent in 1935 
-further demonstrates that translation connected international literature to both print publications 
-and performance. A single work could connect Tashkent to an English playwright, 
-Russian-language intermediaries, and Uzbek translators. 
+intermediary translations in producing  Hamlet:[^3] 
 
-This map is unable to analyze an exhaustive list of translations published during this timeframe. With the Soviet Union’s emphasis on promoting intellectual and artistic culture, translations of novels, plays, and operas were abundant in a way that is not well preserved. The destruction of potentially valuable translations during the time in question is, by no mistake, due to the Great Terror itself. Of the surviving publications, credibly accessing information about a larger sample is not possible without consulting physical records. Another historical reason for the limited number of translations available is because in some works, translators were not credited for their work: a clear missing piece should those works be included in the map. Cho’lpon himself spoke of this in his 1937 speech,[^4] specifically in reference to Shakespeare’s plays:
+The map cannot account for every translation published during this period. Some publications and archival records have not survived or are not readily accessible, while other works did not consistently credit their translators. This creates gaps in the available data and means that the map cannot represent the full extent of Tashkent’s literary connections. Cho’lpon himself spoke of this in his 1937 speech,[^4] specifically in reference to Shakespeare’s plays:
 
 > After "Hamlet" is performed in the theater, the translator's name does not always appear in Shakespeare's work. Nothing is written about a translator in Moscow.
 >
 > Cho'lpon, *Speech* (1937).
  
+This limitation is important because the map represents literary connections through the individuals credited with producing translations. It cannot fully account for uncredited labor behind those connections. Cho’lpon also describes the use of Russian intermediary translations in producing Hamlet, revealing another aspect that the map cannot represent: the entire routes through which the corpus reached Tashkent. A direct line between London and Tashkent therefore simplifies a complicated process of exchange.
 
 The information presented in the map comes from a combination of scholarly research, 
 biographical sources, and historical sources. Quénu’s study provides the institutional context for 
