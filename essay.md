@@ -90,7 +90,7 @@ This map is unable to analyze an exhaustive list of translations published durin
 
 > After "Hamlet" is performed in the theater, the translator's name does not always appear in Shakespeare's work. Nothing is written about a translator in Moscow.
 >
-> Cho'lpon, *Speech* (1937).[^2]
+> Cho'lpon, *Speech* (1937).[^3]
  
 
 The information presented in the map comes from a combination of scholarly research, 
@@ -105,10 +105,10 @@ linguistic boundaries, even through changes in the governing of that network.
 
 [^1]: Chatterjee, Choi, et al. Russia’s Long Twentieth Century. Abingdon, Oxon, and New York, NY: Routledge, 2016.
 
-[^2] Cho‘lpon, Abdulhamid. “Nutq (1937)” [Speech (1937)]. Prepared by Sherali Turdiev (2012). 
+[^3] Cho‘lpon, Abdulhamid. “Nutq (1937)” [Speech (1937)]. Prepared by Sherali Turdiev (2012). 
 Ziyouz.uz  ,  https://ziyouz.uz/matbuot/jadid-matbuoti/cholpon-nutq-1937/ 
 
-[^3] "Oʻzbekiston milliy ensiklopediyasi" (2005).  National  Encyclopedia of Uzbekistan  . Tashkent: 
+[^] "Oʻzbekiston milliy ensiklopediyasi" (2005).  National  Encyclopedia of Uzbekistan  . Tashkent: 
 National Encyclopedia of Uzbekistan State Scientific Publishing House.
 
 [^4]: Quénu, Benjamin. "From Russian to Uzbek: Unequal Cultural Transfers and Institutional Supervision under Stalinist Rule." 2024.
