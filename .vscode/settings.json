@@ -1,0 +1,10 @@
+{
+    "json.schemas": [
+        {
+            "fileMatch": [
+                "**/*.geojson"
+            ],
+            "url": "https://geojson.org/schema/GeoJSON.json"
+        }
+    ]
+}
